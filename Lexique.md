@@ -6,4 +6,7 @@ _Application Programming Interface_ : permet de connecter un logiciel/service d�
 ## DOM  
 _Document Object Model_ : ensemble d'API permettant de contrôler le HTML et style
 
+## OOCSS
+_Oriented Object CSS_ : permet de définir des classes pour certains éléments visuels (les boutons par exemple).  
+
 
