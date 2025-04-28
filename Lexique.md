@@ -3,4 +3,7 @@ _Application Programming Interface_ : permet de connecter un logiciel/service d√
 **Ressources :**  
 [API gratuite](https://github.com/public-apis/public-apis?tab=readme-ov-file#sports--fitness)
 
+## DOM  
+_Document Object Model_ : ensemble d'API permettant de contr√¥ler le HTML et style
+
 
